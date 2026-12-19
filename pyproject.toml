@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="vectormind-mcp"
+version="0.1.0"
+description="Local semantic memory + vector search MCP server for AI agents"
+readme="README.md"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+requires-python=">=3.11"
+keywords=['mcp', 'vector-search', 'embeddings', 'memory', 'rag', 'ai-agents']
+[project.scripts]
+vectormind-mcp="vectormind_mcp.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
